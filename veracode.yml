@@ -37,6 +37,11 @@ veracode_static_scan:
     trigger: false
     commands:
       - "Veracode Static Scan"
+  fix_for_sast:
+  # Fix for SCA configuration
+    pull_request:
+    # Setting trigger to true will enable Fix for SCA on pull requests. Fix for SCA requires SCA scans to be executed on these pull requests.
+      trigger: true
 
 veracode_sca_scan:
   push:
